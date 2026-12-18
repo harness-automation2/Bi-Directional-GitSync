@@ -1,0 +1,18 @@
+template:
+  name: NGPipeAuto_OrgStageTemp_7ZWTsuuqhL
+  identifier: NGPipeAuto_OrgStageTemp_7ZWTsuuqhL
+  versionLabel: Org_Stage
+  type: Stage
+  orgIdentifier: Simlified_Git_sync
+  tags: {}
+  spec:
+    type: Custom
+    spec:
+      execution:
+        steps:
+          - stepGroup:
+              name: Referenced_Step_Group_Template
+              identifier: Referenced_Step_Group_Template
+              template:
+                templateRef: account.NGPipeAuto_AcctStepGroupTempjv6yL5iszl
+                versionLabel: Acct_StepGroup_v1
