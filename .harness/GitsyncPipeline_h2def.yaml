@@ -1,0 +1,30 @@
+pipeline:
+  name: GitsyncPipeline_h2def
+  identifier: GitsyncPipeline_h2def
+  projectIdentifier: SimplifiedGitSync_Do_Not_Delete
+  orgIdentifier: Simlified_Git_sync
+  tags: { }
+  stages:
+    - stage:
+       name: S12
+       identifier: S12
+       description: ""
+       type: Custom
+       spec:
+         execution:
+           steps:
+             - step:
+                 type: ShellScript
+                 name: ShellScript_1
+                 identifier: ShellScript_1
+                 spec:
+                   shell: Bash
+                   onDelegate: true
+                   source:
+                     type: Inline
+                     spec:
+                       script: <+input>
+                   environmentVariables: [ ]
+                   outputVariables: [ ]
+                 timeout: 10m
+           tags: { }
